@@ -1,0 +1,10 @@
+<?php
+require_once __DIR__ . '/config/config.php';
+require_once __DIR__ . '/classes/User.php';
+
+$user = new User();
+$user->logout();
+
+setFlash('success', 'You have been logged out successfully');
+redirect(SITE_URL . '/login.php');
+
